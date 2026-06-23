@@ -1,0 +1,15 @@
+# MockMyData Git Ignore file
+# Prevents sensitive configuration and temp logs from committing to source control
+
+# Database credentials (CRITICAL)
+.env
+
+# XAMPP / Apache local temp logs or config overrides
+.htaccess-local
+rate_limit_logs/
+logs/
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
