@@ -27,3 +27,5 @@ A fast, no-login web utility for developers to parse raw, messy data and instant
 
 ## 📝 License
 This project is open-source and intended for developer prototyping.
+
+<img width="1516" height="820" alt="image" src="https://github.com/user-attachments/assets/63de5aa3-4393-4029-8cb8-6f98bb7b1555" />
